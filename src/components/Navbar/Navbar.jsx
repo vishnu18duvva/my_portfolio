@@ -47,7 +47,7 @@ const Navbar = () => {
         <div className="text-lg font-semibold cursor-pointer">
           <span className="text-[#8245ec]">&lt;</span>
           <span className="text-white">Vishnu</span>
-          <span className="text-[#8245ec]">/</span>
+          <span className="text-[#8245ec]"> / </span>
           <span className="text-white">Duvva</span>
           <span className="text-[#8245ec]">&gt;</span>
         </div>
@@ -79,7 +79,7 @@ const Navbar = () => {
             <FaGithub size={24} />
           </a>
           <a
-            href="https://www.linkedin.com/in/vishnu18duvva"
+            href="https://www.linkedin.com/in/vishnu18duvva/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-300 hover:text-[#8245ec]"
